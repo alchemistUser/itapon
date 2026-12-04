@@ -1,6 +1,13 @@
 # --- Private coursework (team names, drafts, raw Figma exports) ---
 _private/
 
+# --- Internal-only docs & tooling (kept local, not published) ---
+leftoff/
+ROADMAP.md
+ROADMAP-v2.md
+.claude/
+apps/web/AGENTS.md
+
 # --- Secrets ---
 .env
 .env.*

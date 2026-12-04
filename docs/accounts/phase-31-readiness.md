@@ -1,8 +1,7 @@
 # Phase 31 (Account system v2): readiness
 
-Prepared 2026-10-21, before Phase 31 starts. The phase plan is in
-[ROADMAP-v2.md](../../ROADMAP-v2.md#phase-31-account-system-v2). Answers to the decisions
-below get recorded in ROADMAP.md as D20 onwards.
+Prepared 2026-10-21, before Phase 31 starts. Answers to the decisions
+below get recorded in the roadmap's decisions log as D20 onwards.
 
 ## What already exists (v1)
 
